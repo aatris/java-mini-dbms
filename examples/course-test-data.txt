@@ -1,0 +1,191 @@
+create database university;
+
+use university;
+
+create table x(id integer , name text);
+
+create table student(a
+
+text );
+
+select x,y,z
+
+from student
+
+where x=y or y!=z;
+
+describe student;
+
+let x select id,name from student;
+
+rename x(a,b,c)
+
+;
+
+insert  student values("abc","x","aaa",1,2,"yy"
+
+)
+
+;
+
+insert  student values("abc","x","aaa",1,2.345,"yy");
+
+update student set x="abc",y=1,z="dd"
+
+;
+
+update student set x="abc",y=1,z="dd" where a<=b
+
+;
+
+update student set x="abc",y=1,z="dd" where a>c or
+
+b=d
+
+;
+
+update student set x="abc",y=1,z="dd"
+
+;
+
+
+
+delete
+
+student
+
+;
+
+
+
+delete
+
+x;
+
+
+
+use y;
+
+
+
+Create student;
+
+select from student;
+
+select student;
+
+create table student();
+
+create table student(id,id);
+
+use;
+
+rename student);
+
+create database db3;
+
+
+
+use db3;
+
+create table st(id integer primary key, name text, gpa float);
+
+create table prof
+
+(pname text 
+
+,
+
+ssn integer);
+insert  st values (3, "C", 3.0);
+insert  st values (2, "B", 2.0); 
+
+insert  st values (
+
+1, "Abe", 3.5);
+insert  st values (2, "Berror", 2.0);
+
+insert  st values (5, "E", 5); insert  st values (4, "D", 4.44); 
+insert  st values (6, "F", 6.0); 
+
+
+insert  st values (4, "Derror", 2.0); 
+
+insert  prof values ("ABE", 11);
+
+insert  prof values ("C", 33);
+
+
+let st2 KEY ssn select name, gpa, ssn from st,prof where pname=name or gpa=3.0;
+
+select name, gpa, ssn from st2;
+
+select name, gpa, ssn from st2 where ssn=2;
+
+select name, gpa, ssn from st2 where ssn=2 and gpa=3.0;
+select name, gpa, ssn from st2 where ssn=2 and gpa!=3.0;
+
+
+
+select name, gpa, ssn from st,prof where pname=name;
+
+select name,ssn from prof,st where name=pname and gpa=3.0;
+select name,ssn from prof,st where name=pname or gpa=2.0;
+select name,ssn from prof,st where name=pname and pname="C" and gpa=3.0;
+
+select gpa from student where gpa>=3.0 and gpa!=4.44;
+
+select name, gpa from student where id=3 and gpa=3.0 and name="C";
+select name, gpa from student where id!=3 and gpa=3.0 and name="C";
+
+
+create table third (x integer);
+
+insert  third values(1);
+
+insert  
+third values(2);
+
+
+
+select name, ssn, x from third, st, prof where name=pname and id=x;
+
+delete st where name="Abe";
+
+delete prof where ssn>=33;
+
+select ssn from prof;
+
+select name, gpa, ssn from st,prof where pname=name;
+
+
+describe prof;
+
+describe all;
+
+update st set gpa=0.00, name="X" where gpa != 4.0;
+
+select name, gpa from student;
+
+update st set name="abc", gpa=1.1 where id=1;
+
+
+
+update st set name="abc",id=2, gpa=3.0 where id < gpa;
+
+ Select name, gpa, id from st;
+
+
+rename st (x,y,z);
+select y, z from st;
+
+describe st;
+
+
+Select max(gpa) from st;
+Select min(gpa) from st where id>2 and name="John Doe";
+Select average(gpa) from st where id>2;
+Select count(*) from st where id>2 or name="John Doe";
+
+
+exit;
