@@ -1,0 +1,15 @@
+create database demo;
+use demo;
+create table student(id integer primary key, name text, gpa float);
+insert student values(1, "Alice", 3.50);
+insert student values(2, "Bob", 2.75);
+select id,name,gpa from student;
+update student set gpa=3.25 where id=2;
+insert student values(2, "Duplicate", 3.00);
+let passing key id select id,name,gpa from student where gpa>=3.0;
+select id,name,gpa from passing;
+rename passing(studentid,studentname,grade);
+select studentid,studentname,grade from passing;
+select name,grade from student,passing where id=studentid;
+describe all;
+exit;
