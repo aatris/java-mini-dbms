@@ -1,0 +1,30 @@
+Database 'demo' created.
+Using database 'demo'.
+Table 'student' created.
+1 row inserted.
+1 row inserted.
+id | name | gpa
+1. 1 | Alice | 3.5
+2. 2 | Bob | 2.75
+1 row(s) updated.
+Error: Primary key constraint: duplicate key 2.
+Table 'passing' created from 2 row(s); indexed by 'id'.
+id | name | gpa
+1. 1 | Alice | 3.5
+2. 2 | Bob | 3.25
+Attributes of 'passing' renamed.
+studentid | studentname | grade
+1. 1 | Alice | 3.5
+2. 2 | Bob | 3.25
+name | grade
+1. Alice | 3.5
+2. Bob | 3.25
+STUDENT
+  id: Integer PRIMARY KEY
+  name: Text
+  gpa: Float
+PASSING
+  studentid: Integer PRIMARY KEY
+  studentname: Text
+  grade: Float
+Database saved. Goodbye.
